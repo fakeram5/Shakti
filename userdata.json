@@ -188,4 +188,16 @@
         "expirydate": "30-12-2026",
         "Allowoffline": false
     },
+  {
+        "device_id": "8e58e4ce1145724b",
+        "key": "800033688",
+        "expirydate": "30-12-2026",
+        "Allowoffline": false
+    },
+  {
+        "device_id": "46e5ef9fbd199de2",
+        "key": "800133964",
+        "expirydate": "30-12-2026",
+        "Allowoffline": false
+    },
 ]
