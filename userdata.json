@@ -315,4 +315,10 @@
         "expirydate": "05-01-2027",
         "Allowoffline": false
     },
+     {
+        "device_id": "ccd56c4619a0db16",
+        "key": "800110973",
+        "expirydate": "07-01-2027",
+        "Allowoffline": false
+    },
 ]
