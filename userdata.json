@@ -405,4 +405,10 @@
         "expirydate": "22-01-2027",
         "Allowoffline": false
     },
+  {
+        "device_id": "0b8e64acf10c129d",
+        "key": "800052310",
+        "expirydate": "23-01-2027",
+        "Allowoffline": false
+    },
 ]
