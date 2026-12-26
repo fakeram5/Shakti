@@ -105,16 +105,11 @@
   {
         "device_id": "957d1017905e9303",
         "key": "800093274",
-        "expirydate": "25-12-2026",
+        "expirydate": "26-01-2027",
         "Allowoffline": false
     },
   
-    {
-        "device_id": "957d1017905e9303",
-        "key": "800093274",
-        "expirydate": "25-12-2026",
-        "Allowoffline": false
-    },
+   
   {
         "device_id": "10175c326b4500c3",
         "key": "800003175",
@@ -409,6 +404,12 @@
         "device_id": "0b8e64acf10c129d",
         "key": "800052310",
         "expirydate": "23-01-2027",
+        "Allowoffline": false
+    },
+  {
+        "device_id": "e2657fd6a82bb470",
+        "key": "800133752",
+        "expirydate": "26-01-2027",
         "Allowoffline": false
     },
 ]
